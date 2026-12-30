@@ -1,0 +1,10 @@
+10^5 P(1) = -21
+Checked 96 positive integer coefficients. Minimum = 200284247761940480
+Rejected altered certificates = 99
+Rational interpolation agrees on all 8 rows.
+Exact identities passed for the moving zeros, waves, flux, cell boundary and strip minimum.
+n= 1, L= 3, maximum sampled 2-norm error 2.97e-13
+n= 3, L= 8, maximum sampled 2-norm error 1.98e-13
+n= 8, L= 3, maximum sampled 2-norm error 7.15e-13
+n=12, L= 6, maximum sampled 2-norm error 2.71e-13
+n=21, L= 9, maximum sampled 2-norm error 6.17e-13
